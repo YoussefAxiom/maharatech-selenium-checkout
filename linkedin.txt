@@ -1,0 +1,3 @@
+العنوان: Checkout test plan with an automated Selenium suite
+الوصف: A risk-based test plan for a checkout flow plus Selenium tests for the three highest-risk cases, built on ISTQB terminology.
+المهارات: Software Testing, ISTQB, Selenium, Test Automation, Python
